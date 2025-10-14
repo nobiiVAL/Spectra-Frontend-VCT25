@@ -44,6 +44,7 @@ const AGENT_PORTRAITS: { [key: string]: string } = {
   'Nox': 'NoxPortrait.webp',
   'Pandemic': 'PandemicPortrait.webp',
   'Phoenix': 'PhoenixPortrait.webp',
+  'Pine': 'PinePortrait.webp',
   'Rift': 'RiftPortrait.webp',
   'Sarge': 'SargePortrait.webp',
   'Sequoia': 'SequoiaPortrait.webp',

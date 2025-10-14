@@ -84,7 +84,7 @@ export class AgentSelectTestingComponent implements OnInit, AfterViewInit {
   @ViewChild(AgentSelectComponent) agentSelectComponent!: AgentSelectComponent;
 
   readonly agentList = [
-    "Wushu", "Pandemic", "Hunter", "Phoenix", "Thorne",
+    "Wushu", "Pandemic", "Hunter", "Phoenix", "Pine", "Thorne",
     "Sarge", "Gumshoe", "Vampire", "Killjoy", "Breach"
   ];
 
