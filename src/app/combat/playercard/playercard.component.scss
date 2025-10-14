@@ -554,3 +554,15 @@ app-shield-icon {
 	top: 0px;
   z-index: -1;
 }
+
+.kill-leader-video {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 348px;
+  height: 37px;
+  opacity: 0.3;
+  z-index: 2;
+  object-fit: cover;
+  pointer-events: none;
+}

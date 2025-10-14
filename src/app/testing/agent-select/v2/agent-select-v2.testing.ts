@@ -18,7 +18,7 @@ export class AgentSelectV2TestingComponent implements OnInit, AfterViewInit {
   readonly agentList = [
     "Aggrobot", "BountyHunter", "Breach", "Cable", "Cashew", "Clay", 
     "Deadeye", "Grenadier", "Guide", "Gumshoe", "Hunter", "Killjoy", 
-    "Mage", "Nox", "Pandemic", "Phoenix", "Rift", "Sarge", "Sequoia", 
+    "Mage", "Nox", "Pandemic", "Phoenix", "Pine", "Rift", "Sarge", "Sequoia", 
     "Smonk", "Sprinter", "Stealth", "Terra", "Thorne", "Vampire", 
     "Wraith", "Wushu"
   ];

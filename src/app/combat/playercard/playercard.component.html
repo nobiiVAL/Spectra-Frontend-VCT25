@@ -8,6 +8,15 @@
   </div>
   <div class="player-card" [ngClass]="{ observed: player.isObserved, 'dead': !player.isAlive }">
     <div id="aaa">
+      <video
+        *ngIf="hasHighestKills() && player.isAlive"
+        class="kill-leader-video"
+        autoplay
+        muted
+        loop
+        [src]="assets + '/combat/kill_leader.webm'"
+      ></video>
+      
       <!-- Dead player gradient (priority over spectator) -->
       <svg
         *ngIf="!player.isAlive"
@@ -180,8 +189,10 @@
             class="currency-container"
             [class]="side"
             *ngIf="!match.showAliveKDA || !player.isAlive"
-            [@creditsDeathAnimation]="!player.isAlive"
-            [style.transform]="!player.isAlive ? 'translateY(52px) translateX(-140px)' : 'none'"
+            [@creditsDeathAnimationOffset]="!player.isAlive && shouldUseExtraOffset"
+            [@creditsDeathAnimation]="!player.isAlive && !shouldUseExtraOffset"
+            [style.transform]="!player.isAlive ? (shouldUseExtraOffset ? 'translateY(52px) translateX(-170px)' : 'translateY(52px) translateX(-140px)') : 'none'"
+            [style.left]="!player.auxiliaryAvailable.health || hideAuxiliary ? '200px' : '170px'"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -203,7 +214,7 @@
                [ngStyle]="{
                 transform: 
                   (side === 'right' ? 'scaleX(-1) ' : '') +
-                  (!player.auxiliaryAvailable.health || !hideAuxiliary ? 'translateY(1px)' : 'translateY(0px)')
+                  (!player.auxiliaryAvailable.health || hideAuxiliary ? 'translateY(1px)' : 'translateY(0px)')
           }"
           
         >
@@ -214,8 +225,10 @@
         class="alive-kda-container"
         [class]="side"
         *ngIf="match.showAliveKDA && player.isAlive"
-        [@creditsDeathAnimation]="!player.isAlive"
-        [style.transform]="!player.isAlive ? 'translateY(52px) translateX(-140px)' : 'none'"
+        [@creditsDeathAnimationOffset]="!player.isAlive && shouldUseExtraOffset"
+        [@creditsDeathAnimation]="!player.isAlive && !shouldUseExtraOffset"
+        [style.transform]="!player.isAlive ? (shouldUseExtraOffset ? 'translateY(52px) translateX(-170px)' : 'translateY(52px) translateX(-140px)') : 'none'"
+        [style.left]="!player.auxiliaryAvailable.health || hideAuxiliary ? '184px' : '170px'"
       >
         <div
           class="alive-kda-text"
