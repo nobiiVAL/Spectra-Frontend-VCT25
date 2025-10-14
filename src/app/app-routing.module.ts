@@ -26,13 +26,6 @@ export const routes: Routes = [
         path: "",
         component: OverlayComponent,
       },
-      {
-        path: "minimal",
-        component: OverlayComponent,
-        data: {
-          minimal: true,
-        },
-      },
     ],
   },
   {
@@ -41,13 +34,6 @@ export const routes: Routes = [
       {
         path: "",
         component: TestingComponent,
-      },
-      {
-        path: "minimal",
-        component: TestingComponent,
-        data: {
-          minimal: true,
-        },
       },
     ],
   },
@@ -70,13 +56,6 @@ export const routes: Routes = [
       {
         path: "",
         component: AutoswitchComponent,
-      },
-      {
-        path: "minimal",
-        component: AutoswitchComponent,
-        data: {
-          minimal: true,
-        },
       },
     ],
   },
